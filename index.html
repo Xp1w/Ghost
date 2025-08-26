@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درع العراق الرقمي من صنع FOX - Iraq Digital Shield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- وضع الشبح -->
+    <div id="ghostMode" class="ghost-mode" style="display: flex;">
+        <div class="fake-browser">
+            <div class="browser-header">
+                <div class="browser-buttons">
+                    <span class="btn-close"></span>
+                    <span class="btn-minimize"></span>
+                    <span class="btn-maximize"></span>
+                </div>
+                <div class="address-bar">https://www.google.com</div>
+            </div>
+            <div class="browser-content">
+                <h2>Google</h2>
+                <div class="search-box">
+                    <input type="text" placeholder="البحث في Google أو كتابة عنوان URL" style="">
+                    <button>بحث Google</button>
+                </div>
+            </div>
+        </div>
+        <button id="exitGhostMode" class="exit-ghost-btn">العودة للبرنامج</button>
+    </div>
+
+    <!-- معلومات الإصدار -->
+    <div class="version-info">
+        النسخة الويب v1.0.0 | Fsociety Iraq
+    </div>
+
+    <script src="script.js"></script>
+    <audio id="successSound" preload="auto">
+        <source src="assets/success.wav" type="audio/wav">
+    </audio>
+    <audio id="errorSound" preload="auto">
+        <source src="assets/error.wav" type="audio/wav">
+    </audio>
+
+</body>
+</html>
+
